@@ -1,0 +1,6 @@
+{
+  "name": "Pihul & Sudhanshu",
+  "description": "A beautiful, premium scrapbook and romantic diary celebrating the relationship of Pihul and Sudhanshu, started on 23 June 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
